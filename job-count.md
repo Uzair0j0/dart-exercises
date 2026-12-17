@@ -1,6 +1,6 @@
 # Job count, 16 Dec 2026
 
-Searched on 16 Dec 2026, location: Pakistan.
+Searched on 16 Dec 2026, location: Islamabad.
 
 | Search | Rozee.pk | LinkedIn | Indeed |
 |---|---|---|---|
